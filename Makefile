@@ -1,8 +1,9 @@
 SHELL=/bin/bash
 DATETIME:=$(shell date -u +%Y%m%dT%H%M%SZ)
 
-ECR_NAME_DEV:=<REPOSITORY_NAME>-dev # NOTE: required update from template values
-ECR_URL_DEV:=222053980223.dkr.ecr.us-east-1.amazonaws.com/<REPOSITORY_NAME>-dev # NOTE: required update from template values
+# Replace <REPOSITORY_NAME> with the repository name before deploying.
+ECR_NAME_DEV:=<REPOSITORY_NAME>-dev
+ECR_URL_DEV:=222053980223.dkr.ecr.us-east-1.amazonaws.com/<REPOSITORY_NAME>-dev
 
 CPU_ARCH ?= $(shell cat .aws-architecture 2>/dev/null || echo "linux/amd64")
 

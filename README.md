@@ -11,10 +11,7 @@ A template repository for creating Python CLI applications.
 5. Update license if needed (check app-specific dependencies for licensing terms).
 6. Check Github repository settings:
    - Confirm repo branch protection settings are correct (see [dev docs](https://mitlibraries.github.io/guides/basics/github.html) for details)
-   - Confirm that all of the following are enabled in the repo's code security and analysis settings:
-      - Dependabot alerts
-      - Dependabot security updates
-      - Secret scanning
+   - Confirm that secret scanning is enabled in the repository's security settings.
 7. Create a Sentry project for the app if needed (we want this for most apps):
    - Send initial exceptions to Sentry project for dev, stage, and prod environments to create them.
    - Create an alert for the prod environment only, with notifications sent to the appropriate team(s).
@@ -32,13 +29,8 @@ Description of the app
 - To update dependencies: `make update`
 - To run unit tests: `make test`
 - To lint the repo: `make lint`
-- To run the app: 
-   - `my-app`
-      - requires activated project `uv` python environment
-      - utilizes `uv` built entrypoint (see `project.scripts` in `pyproject.toml`)
-      - does not support loading a `.env` file
-   - `uv run --env-file .env my-app`
-      - More verbose but supports loading a `.env` file 
+- To run the app using the entry point in `pyproject.toml`: `uv run my-app`
+- To load environment variables from a local file: `uv run --env-file .env my-app`
 
 ## Environment Variables
 
