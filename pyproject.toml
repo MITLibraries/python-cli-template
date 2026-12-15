@@ -41,19 +41,22 @@ show-fixes = true
 select = ["ALL", "PT"]
 ignore = [
     "COM812",
-    "D107", 
-    "N812", 
-    "PTH", 
+    "D107",
+    "N812",
+    "PTH",
     "C90",
     "D100",
-    "D101", 
+    "D101",
     "D102",
     "D103",
-    "D104", 
+    "D104",
     "PLR0912",
-    "PLR0913", 
+    "PLR0913",
     "PLR0915",
     "S321",
+    "CPY001",
+    "TD002",
+    "TD003",
 ]
 
 # allow autofix behavior for specified rules
